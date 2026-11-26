@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>Locale Website</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <section class="current">
+    <div class="label">当前网站</div>
+    <div id="host" class="host">—</div>
+    <select id="current-lang"></select>
+    <p id="hint" class="hint"></p>
+  </section>
+
+  <section>
+    <div class="label">手动添加</div>
+    <form id="add-form" class="row">
+      <input id="add-domain" placeholder="example.com" autocomplete="off" required>
+      <select id="add-lang"></select>
+      <button type="submit">添加</button>
+    </form>
+  </section>
+
+  <section>
+    <div class="label">已配置 <span id="count"></span></div>
+    <ul id="rules"></ul>
+    <p id="empty" class="hint">还没有配置任何网站。</p>
+  </section>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
