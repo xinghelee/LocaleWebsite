@@ -22,6 +22,7 @@
 | `declarativeNetRequest` 改写 `Accept-Language` 请求头 | 由服务端判断语言的网站（大多数网站） |
 | 在 `document_start` 往页面里注入脚本，改写 `navigator.language` / `navigator.languages` 和 `Intl.*` 的默认语言 | 由前端 JS 判断语言的网站（SPA） |
 | 检测到 Next.js 内置 i18n（`__NEXT_DATA__` 里有 `locales`）时，跳转到对应语言的路径，如 `/` → `/zh` | 用 URL 路径区分语言的 Next.js 网站 |
+| 页面 `<head>` 里有 `<link rel="alternate" hreflang="…">` 且当前页面不是所选语言时，跳转到对应语言的同源页面 | 每种语言一个独立页面的静态站、CMS |
 
 ## 限制
 
